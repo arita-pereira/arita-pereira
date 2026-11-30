@@ -16,6 +16,12 @@ I'm looking for a Data Analyst role where I can keep growing toward ML/AI Engine
 
 ## Projects
 
+**[Street Guide Data Cleaning](https://github.com/arita-pereira/street-guide-data-cleaning)**
+
+<img src="assets/street_guide_cleaning_flow.png" alt="Street Guide Data Cleaning: data flow" width="700">
+
+My part of Hack the Map, a one-day charity hackathon in Barcelona (November 2026), on the Arrels Fundació challenge. Our team of four built a prototype digital street guide for homeless people, and I handled the data cleaning. The guide came from a Jotform Excel export where each volunteer call added a row, so one place could appear several times between 2022 and 2026 under different names. On the real data (not in the repo), my Python script took 145 rows down to 85 unique resources with 237 services, and 49 of them qualify for the public guide. The repo runs on invented sample data with the same problems and needs only the Python standard library.
+
 **[Marketing Campaign Performance: Exploratory Data Analysis](https://github.com/IA-P1-BCN/EDA_project_by_Rita)**
 
 <img src="assets/eda_marketing_flow.png" alt="Marketing Campaign Performance: analysis flow" width="700">
